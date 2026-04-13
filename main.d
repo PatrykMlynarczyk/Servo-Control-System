@@ -1,0 +1,9 @@
+.\main.o: main.c
+.\main.o: C:\Keil\ARM\Inc\Philips\LPC210X.H
+.\main.o: led.h
+.\main.o: keyboard.h
+.\main.o: servo.h
+.\main.o: uart.h
+.\main.o: C:\Keil\ARM\ARMCC\bin\..\include\string.h
+.\main.o: command_decoder.h
+.\main.o: timer_interrupts.h

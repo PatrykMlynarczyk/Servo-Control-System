@@ -1,0 +1,37 @@
+Dependencies for Project 'Mlynarczyk_P2', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x69AC275D)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\main.c)(0x69BAB577)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\main.o --omf_browse .\main.crf --depend .\main.d)
+I (C:\Keil\ARM\Inc\Philips\LPC210X.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\led.h)(0x69AC39FF)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\keyboard.h)(0x69AC275D)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\servo.h)(0x69AC816B)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\uart.h)(0x69ADCF21)
+I (C:\Keil\ARM\ARMCC\include\string.h)(0x69BAB676)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\command_decoder.h)(0x69B2BF99)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\timer_interrupts.h)(0x69BAB559)
+F (.\led.c)(0x69AC275D)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\led.o --omf_browse .\led.crf --depend .\led.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\led.h)(0x69AC39FF)
+F (.\keyboard.c)(0x69AC275D)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\keyboard.o --omf_browse .\keyboard.crf --depend .\keyboard.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\keyboard.h)(0x69AC275D)
+F (.\timer.c)(0x69AC275D)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\timer.o --omf_browse .\timer.crf --depend .\timer.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\timer.h)(0x69AC275D)
+F (.\timer_interrupts.c)(0x69BAB53B)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\timer_interrupts.o --omf_browse .\timer_interrupts.crf --depend .\timer_interrupts.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\timer_interrupts.h)(0x69BAB559)
+F (.\servo.c)(0x69BAB55E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\servo.o --omf_browse .\servo.crf --depend .\servo.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\led.h)(0x69AC39FF)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\servo.h)(0x69AC816B)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\timer_interrupts.h)(0x69BAB559)
+F (.\uart.c)(0x69B2BD0D)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\uart.o --omf_browse .\uart.crf --depend .\uart.d)
+I (C:\Keil\ARM\Inc\Philips\LPC210X.H)(0x51C7FF8C)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\uart.h)(0x69ADCF21)
+I (C:\Keil\ARM\ARMCC\include\string.h)(0x69BAB676)
+F (.\string.c)(0x69B2B75A)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\string.o --omf_browse .\string.crf --depend .\string.d)
+I (C:\Keil\ARM\ARMCC\include\string.h)(0x69BAB676)
+F (.\command_decoder.c)(0x69B2BFAF)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\command_decoder.o --omf_browse .\command_decoder.crf --depend .\command_decoder.d)
+I (C:\Users\Patryk\Desktop\PPSW na Linuxa\Wysy³anie ³añcuchów\command_decoder.h)(0x69B2BF99)
+I (C:\Keil\ARM\ARMCC\include\string.h)(0x69BAB676)

@@ -1,0 +1,15 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\main.o"
+".\led.o"
+".\keyboard.o"
+".\timer.o"
+".\timer_interrupts.o"
+".\servo.o"
+".\uart.o"
+".\string.o"
+".\command_decoder.o"
+--strict --scatter ".\Mlynarczyk_P2.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Mlynarczyk_P2.map" -o .\Mlynarczyk_P2.axf
